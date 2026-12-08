@@ -1,0 +1,219 @@
+<!-- Make the font small and chenge it to helvetica using the bold for title and regular for photo description and thin for the small little details like next previous all others-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4efe6">
+
+    <title>Places I Keep — Travel Bulletin Board</title>
+
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <main class="app">
+
+      <!-- Travel Bulletin Board -->
+      <section
+        id="board-screen"
+        class="board-screen"
+        aria-labelledby="board-title"
+      >
+        <header class="board-header">
+          <p class="eyebrow">A little collection of everywhere</p>
+
+          <h1 id="board-title">Mihika's DigiDiary</h1>
+
+          <p class="intro">
+            Five places, infinite memories!
+          </p>
+        </header>
+
+        <div class="board" aria-label="Travel bulletin board">
+
+          <button
+            class="note note-la"
+            data-location="la"
+            aria-label="Open Los Angeles photo gallery"
+          >
+            <span class="pin"></span>
+            <span class="note-city">Los Angeles</span>
+            <span class="note-sub"></span>
+          </button>
+
+          <button
+            class="note note-nyc"
+            data-location="nyc"
+            aria-label="Open New York City photo gallery"
+          >
+            <span class="pin pin-blue"></span>
+            <span class="note-city">New York</span>
+            <span class="note-sub"></span>
+          </button>
+
+          <button
+            class="note note-berlin"
+            data-location="berlin"
+            aria-label="Open Berlin photo gallery"
+          >
+            <span class="pin pin-green"></span>
+            <span class="note-city">Berlin</span>
+            <span class="note-sub"></span>
+          </button>
+
+          <button
+            class="note note-mumbai"
+            data-location="mumbai"
+            aria-label="Open Mumbai photo gallery"
+          >
+            <span class="pin pin-pink"></span>
+            <span class="note-city">Mumbai</span>
+            <span class="note-sub"></span>
+          </button>
+
+          <button
+            class="note note-nepal"
+            data-location="nepal"
+            aria-label="Open Nepal photo gallery"
+          >
+            <span class="pin pin-purple"></span>
+            <span class="note-city">Nepal</span>
+            <span class="note-sub"></span>
+          </button>
+
+          <p class="board-caption">
+            CLICK A NOTE TO OPEN A GALLERY
+          </p>
+        </div>
+
+        <footer class="board-footer">
+          
+        </footer>
+      </section>
+
+      <!-- Photo Gallery -->
+      <section
+        id="gallery-screen"
+        class="gallery-screen"
+        aria-label="Photo gallery"
+        hidden
+      >
+        <button
+          id="close-gallery"
+          class="close-button"
+          type="button"
+          aria-label="Close gallery and return to bulletin board"
+        >
+          ×
+        </button>
+
+        <div class="gallery-topline">
+          <p class="eyebrow">Mihika's DigiDiary</p>
+
+          <p class="keyboard-hint">
+            <kbd>SPACE</kbd> next photo
+            <span>·</span>
+            <kbd>←</kbd><kbd>→</kbd> browse
+          </p>
+        </div>
+
+        <div class="gallery-heading">
+          <div>
+            <h2 id="gallery-title">Los Angeles</h2>
+            <p id="gallery-subtitle"></p>
+          </div>
+
+          <div class="counter">
+            <span id="photo-current">01</span>
+            <span class="counter-line"></span>
+            <span id="photo-total">06</span>
+          </div>
+        </div>
+
+        <div
+          class="photo-stage"
+          id="photo-stage"
+          tabindex="0"
+          aria-label="Photo. Press Space or an arrow key to see another photo."
+        >
+          <img
+            id="gallery-photo"
+            src="photos/la/la-01.jpg"
+            alt="Travel memory from Los Angeles, photograph 1"
+          >
+
+          <div class="photo-shade"></div>
+
+          <div class="photo-caption">
+            <p
+              class="photo-location"
+              id="photo-location-label"
+            >
+              LOS ANGELES / 01
+            </p>
+
+            <p
+              class="photo-description"
+              id="photo-description"
+            >
+              A little moment from the journey.
+            </p>
+          </div>
+
+          <button
+            id="description-toggle"
+            class="description-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="description-panel"
+          >
+            ⓘ <span>Photo note</span>
+          </button>
+
+          <div
+            id="description-panel"
+            class="description-panel"
+            hidden
+          >
+            <p id="description-panel-text"></p>
+          </div>
+        </div>
+
+        <div class="gallery-controls">
+          <button
+            id="previous-photo"
+            class="arrow-button"
+            type="button"
+            aria-label="Previous photo"
+          >
+            ← <span>Previous</span>
+          </button>
+
+          <div
+            class="progress-dots"
+            id="progress-dots"
+            aria-label="Photo position"
+          ></div>
+
+          <button
+            id="next-photo"
+            class="arrow-button next"
+            type="button"
+            aria-label="Next photo"
+          >
+            <span>Next</span> →
+          </button>
+        </div>
+
+        <p class="mobile-hint">
+          Tap the photo or use the arrows to explore. Tap “Photo note”
+          to read its description.
+        </p>
+      </section>
+
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
