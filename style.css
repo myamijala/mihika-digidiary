@@ -13,7 +13,6 @@ select {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Main diary title */
 #board-title {
   font-family: Helvetica, Arial, sans-serif;
   font-weight: 700;
@@ -21,7 +20,6 @@ select {
   line-height: 1.1;
 }
 
-/* Gallery location titles */
 #gallery-title {
   font-family: Helvetica, Arial, sans-serif;
   font-size: clamp(1.35rem, 2.5vw, 2rem);
@@ -31,7 +29,6 @@ select {
   margin-bottom: 0.35rem;
 }
 
-/* Small subtitle beneath the gallery title */
 #gallery-subtitle {
   font-family: Helvetica, Arial, sans-serif;
   font-size: 0.8rem;
@@ -40,13 +37,11 @@ select {
   letter-spacing: 0.01em;
 }
 
-/* Photo stage */
 .photo-stage {
   position: relative;
   overflow: hidden;
 }
 
-/* Photo location and number */
 .photo-location {
   font-family: Helvetica, Arial, sans-serif;
   font-size: 0.62rem;
@@ -57,7 +52,6 @@ select {
   margin-bottom: 0.45rem;
 }
 
-/* Main photo description */
 .photo-description {
   font-family: Helvetica, Arial, sans-serif;
   font-size: clamp(0.8rem, 1.15vw, 0.95rem);
@@ -70,13 +64,11 @@ select {
   text-wrap: pretty;
 }
 
-/* Photo caption positioning and readability */
 .photo-caption {
   max-width: min(85%, 42rem);
   padding: 1rem 1.25rem;
 }
 
-/* Photo description information panel */
 .description-panel {
   font-family: Helvetica, Arial, sans-serif;
   font-size: 0.82rem;
@@ -90,7 +82,6 @@ select {
   margin: 0;
 }
 
-/* Small eyebrow labels and diary details */
 .eyebrow,
 .keyboard-hint,
 .mobile-hint,
@@ -102,20 +93,17 @@ select {
   letter-spacing: 0.06em;
 }
 
-/* Keyboard instructions */
 .keyboard-hint {
   font-size: 0.65rem;
   line-height: 1.6;
 }
 
-/* Keyboard key labels */
 .keyboard-hint kbd {
   font-family: Helvetica, Arial, sans-serif;
   font-size: 0.62rem;
   font-weight: 300;
 }
 
-/* Previous and next controls */
 .arrow-button {
   font-family: Helvetica, Arial, sans-serif;
   font-size: 0.72rem;
@@ -123,7 +111,6 @@ select {
   letter-spacing: 0.04em;
 }
 
-/* Photo note toggle */
 .description-toggle {
   font-family: Helvetica, Arial, sans-serif;
   font-size: 0.7rem;
@@ -131,7 +118,6 @@ select {
   letter-spacing: 0.025em;
 }
 
-/* Photo counter */
 .counter {
   font-family: Helvetica, Arial, sans-serif;
   font-size: 0.78rem;
@@ -139,14 +125,12 @@ select {
   font-variant-numeric: tabular-nums;
 }
 
-/* Sticky-note titles */
 .note-city {
   font-family: Helvetica, Arial, sans-serif;
   font-weight: 700;
   letter-spacing: -0.015em;
 }
 
-/* Introductory text on the board */
 .intro {
   font-family: Helvetica, Arial, sans-serif;
   font-size: 0.88rem;
@@ -154,14 +138,12 @@ select {
   line-height: 1.65;
 }
 
-/* Smaller instructions on mobile */
 .mobile-hint {
   font-size: 0.68rem;
   line-height: 1.6;
   letter-spacing: 0.025em;
 }
 
-/* Keep long descriptions comfortable on smaller screens */
 @media (max-width: 600px) {
   .photo-caption {
     max-width: 92%;
