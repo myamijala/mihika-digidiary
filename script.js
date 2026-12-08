@@ -2,10 +2,10 @@
 const GALLERIES = {
   la: {
     title: 'Los Angeles',
-    folder: 'la',
+    folder: '/photos/la/',
     photos: [
       {
-        file: 'https://github.com/myamijala/mihika-digidiary/blob/main/photos/la/la-01.JPG',
+        file: 'la-01.JPG',
         description: 'Red structure, triangular shape and modernist, against corporate buildings with low sunshine.'
       },
       {
