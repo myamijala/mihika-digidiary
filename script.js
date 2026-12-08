@@ -2,7 +2,7 @@
 const GALLERIES = {
   la: {
     title: 'Los Angeles',
-    folder: '/photos/la',
+    folder: 'la',
     photos: [
       {
         file: 'la-01.JPG',
