@@ -9,23 +9,23 @@ const GALLERIES = {
         description: 'Red structure, triangular shape and modernist, against corporate buildings with low sunshine.'
       },
       {
-        file: 'la-02.jpg',
+        file: 'la-02.JPG',
         description: 'Bracelets stand in Chinatown, a variety of bracelets in red, green, and brown on vertical and horizontal displays.'
       },
       {
-        file: 'la-03.jpg',
+        file: 'la-03.JPG',
         description: 'Red lanterns against green trees next to a pagoda structure in Chinatown, elderly man watering the shorter trees.'
       },
       {
-        file: 'la-04.jpg',
+        file: 'la-04.JPG',
         description: 'Sunset in the background of LA traffic, Chinatown street sign on the right with lights of restaurants in the background, pink lights on buildings.'
       },
       {
-        file: 'la-05.jpg',
+        file: 'la-05.JPG',
         description: 'Stairs on the left side, LED sign with "COME ON UP!" with a figure of a person walking up the stairs, a woman on the right walking up stairs mirroring motion. '
       },
       {
-        file: 'la-06.jpg',
+        file: 'la-06.JPG',
         description: 'At dusk, a woman standing in front of a four-fold black board covered in shining pins and magnets, two other people standing to the right and another person to the left. '
       }
     ]
@@ -36,27 +36,27 @@ const GALLERIES = {
     folder: 'nyc',
     photos: [
       {
-        file: 'nyc-01.jpg',
+        file: 'nyc-01.JPG',
         description: 'The woman in the photo is between walking people and cars at crosswalk, buildings in the background and food cart lights on the left hand side at nighttime.'
       },
       {
-        file: 'nyc-02.jpg',
+        file: 'nyc-02.JPG',
         description: 'Downtown NYC at nighttime traffic toward the left side with visible street and building lights, people on the left hand side walking the direction of traffic.  '
       },
       {
-        file: 'nyc-03.jpg',
+        file: 'nyc-03.JPG',
         description: 'Rockefeller Center at nighttime centered with two buildings on each side, lit with pink lights, at nighttime. '
       },
       {
-        file: 'nyc-04.jpg',
+        file: 'nyc-04.JPG',
         description: 'People lit by pink light at nighttime, heavy on the left and right side, skating at Bryant Park with a Bank of America kiosk on the left and dimly lit buildings in the background.  '
       },
       {
-        file: 'nyc-05.jpg',
+        file: 'nyc-05.JPG',
         description: 'The mans face occupies the left 2/3rd of the frame, an orange background with a row of New York blue and white ornaments in the center right. '
       },
       {
-        file: 'nyc-06.jpg',
+        file: 'nyc-06.JPG',
         description: 'Buildings in the background, traffic at nighttime on the right side and two walking people, in bright blue and green, walking on the left hand side with street lights.'
       }
     ]
@@ -67,27 +67,27 @@ const GALLERIES = {
     folder: 'berlin',
     photos: [
       {
-        file: 'berlin-01.jpg',
+        file: 'berlin-01.JPG',
         description: 'Marble statue of a man from the side, cherubs and women surrounding him, all in a fountain. Green trees cover the frame, with white flowered bushes in the right corner, with a man biking exactly in front of the statue. '
       },
       {
-        file: 'berlin-02.jpg',
+        file: 'berlin-02.JPG',
         description: 'Brandenburg gate at daytime, cloudy and blue sky in the background looking at the teal horses on top of the marble gate from a worms eye view.'
       },
       {
-        file: 'berlin-03.jpg',
+        file: 'berlin-03.JPG',
         description: 'Holocaust Tower room with metal faces covering the floor, person walking in the center with sunlight bleeding through the concrete background. Small windows line the center. '
       },
       {
-        file: 'berlin-04.jpg',
-        description: 'The beautiful with multiple apartmeents outside view with balconies and the green glass is just making it more attractive and fascinating. '
+        file: 'berlin-04.JPG',
+        description: 'Modernist apartments with an outside view, balconies and green glass is making it more attractive and fascinating, with a flag hanging from the side. '
       },
       {
-        file: 'berlin-05.jpg',
+        file: 'berlin-05.JPG',
         description: 'Outside the Jewish Museum Berlin at daytime, small tree branches creeping into concrete structures taking up both corners of the photo. The building is centered, and contrasts the concrete slabs with modern, sleek sharp corners and angles. '
       },
       {
-        file: 'berlin-06.jpg',
+        file: 'berlin-06.JPG',
         description: 'Historical building with teal details, brown in color with small paintings under each arch. people and trees in the foreground, bright green, and people at the bottom facing the building. '
       }
     ]
@@ -98,27 +98,27 @@ const GALLERIES = {
     folder: 'mumbai',
     photos: [
       {
-        file: 'mumbai-01.jpg',
+        file: 'mumbai-01.JPG',
         description: 'Daytime outside the apartment complex, children playing in the middle surrounded by palm trees with cars lining both sides.'
       },
       {
-        file: 'mumbai-02.jpg',
+        file: 'mumbai-02.JPG',
         description: 'Nighttime outside an outdoor shopping complex, on the left hand someone is carrying the box, rest of the frame is shoe vendors and their stands.'
       },
       {
-        file: 'mumbai-03.jpg',
+        file: 'mumbai-03.JPG',
         description: 'Five children in the center, with dark black hair and big eyes, wearing bright greens, yellows, and pinks, showing a peace sign to the camera in a crowded street. '
       },
       {
-        file: 'mumbai-04.jpg',
+        file: 'mumbai-04.JPG',
         description: 'Three boys sitting, taking a selfie in the right bottom corner with the Mumbai skyline above the water behind them, midday.'
       },
       {
-        file: 'mumbai-05.jpg',
+        file: 'mumbai-05.JPG',
         description: 'Two men working in a food truck on the right-hand side, filling Dosa and folding them, wearing red uniforms and hairnets, facing the left.'
       },
       {
-        file: 'mumbai-06.jpg',
+        file: 'mumbai-06.JPG',
         description: 'The head of Buddha lying to the left sign on a small half wheel stone structure, Chhatrapati Shivaji Maharaj Vastu Sangrahalaya in the background during sunset. Palmtrees and bright green grass surrounding. '
       }
     ]
@@ -129,27 +129,27 @@ const GALLERIES = {
     folder: 'nepal',
     photos: [
       {
-        file: 'nepal-01.jpg',
+        file: 'nepal-01.JPG',
         description: 'Swayambhunath temple is centered in front of a blue sky, the temples eyes facing both left and right, with flags hanging from every corner of its golden arch, and white buildings taking up the foreground.  '
       },
       {
-        file: 'nepal-02.jpg',
+        file: 'nepal-02.JPG',
         description: 'Red stairs with people descending them, contrasted by a blue background with figures from the Patale Chhango temple in brown clay following the curvature of the stairs. '
       },
       {
-        file: 'nepal-03.jpg',
+        file: 'nepal-03.JPG',
         description: 'Nepali royal statue in ivory in the center, two columns in its background with two Nepali statues on either side of the center statue and a staircase on each side.'
       },
       {
-        file: 'nepal-04.jpg',
+        file: 'nepal-04.JPG',
         description: 'Ox standing in an open street in daylight, brown black and white in color with horns, on the lefthand side with stores closed up in the background and RedBull advertisements. Two women are eating and watching it on the right-hand side, and a woman is working at the open stand behind them.  '
       },
       {
-        file: 'nepal-05.jpg',
+        file: 'nepal-05.JPG',
         description: 'The corner of a busy street, sunlighted dimmed by the buildings, with country flags hanging across the top of the buildings with stores on either side, people walking to the vertical building in daylight. '
       },
       {
-        file: 'nepal-06.jpg',
+        file: 'nepal-06.JPG',
         description: 'Multicolored flags during sunset hanging across trees at the top of the photo, with red and golden temple arches take up the foreground with people walking between them.'
       }
     ]
