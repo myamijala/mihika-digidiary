@@ -5,7 +5,7 @@ const GALLERIES = {
     folder: 'la',
     photos: [
       {
-        file: 'la-01.jpg',
+        file: 'https://github.com/myamijala/mihika-digidiary/blob/main/photos/la/la-01.JPG',
         description: 'Red structure, triangular shape and modernist, against corporate buildings with low sunshine.'
       },
       {
