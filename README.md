@@ -52,11 +52,11 @@ User experience: Users can understand more about the places and moments represen
 
 - Technologies Used
 
-- HTML: Defines the structure and content of the website.
-- CSS: Controls the visual design, typography, layout, and responsive styling.
-- JavaScript: Handles destination selection, photo navigation, and dynamic descriptions.
-- GitHub: Stores and manages the project's source code.
-- GitHub Pages: Publishes the website for public access.
+  HTML: Defines the structure and content of the website.
+  CSS: Controls the visual design, typography, layout, and responsive styling.
+  JavaScript: Handles destination selection, photo navigation, and dynamic descriptions.
+  GitHub: Stores and manages the project's source code.
+  GitHub Pages: Publishes the website for public access.
 
 The project uses plain HTML, CSS, and JavaScript without requiring a framework or build step.
 
